@@ -1,3 +1,3 @@
 Name: Jacob Roland
 Project: Music Artist Site
-Netlify URL: 
+Netlify URL: https://jwmusic-site.netlify.app
